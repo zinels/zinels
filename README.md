@@ -1,18 +1,23 @@
-# 👋 Hi, I'm Tanzeel Rahman
+👋 Hi, I’m Tanzeel Rahman
 
-🎓 Computer Science Honors Student @ University of South Florida  
-🧠 Research Assistant | 💻 Full Stack Developer | 🤖 AI/ML Enthusiast  
-📍 Tampa, FL | 🌐 [tanzeelr.netlify.app](https://tanzeelr.netlify.app)
+Software Engineering Intern | Backend & Application Development  
+Computer Science Honors Student @ University of South Florida
 
----
+📍 Tampa, FL  
+🔗 Portfolio: https://tanzeelr.netlify.app
+
 
 ## 🚀 About Me
 
-I’m passionate about building software that solves real-world problems, especially in the fields of education, mental health, and research accessibility. Whether it’s creating full-stack dashboards, collaborating with psychologists on behavioral tools, or experimenting with GPT-powered summarizers, I love turning ideas into impact.
+I’m a software engineering intern focused on building production-grade applications and backend systems.
 
-Currently, I’m a research assistant at the EnCoDe Lab and the NSF RED program, where I work on Unity-based behavioral simulations and study how AI can enhance learning in engineering education.
+I’ve worked on real-world research and industry projects involving:
+- Unity-based Android applications used in behavioral research
+- Full-stack platforms with REST APIs, databases, and web scraping
+- Backend services focused on reliability, scalability, and clean architecture
 
-I enjoy learning new technologies and working across the stack—from front-end UI design to backend logic, data visualization, and cloud deployment.
+Currently, I work as a Research Assistant at the EnCoDe Lab and a Software Engineering Intern at BTCL, where I build systems used in real environments—not toy projects.
+
 
 ---
 
