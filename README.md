@@ -4,7 +4,7 @@ Software Engineering Intern | Backend & Application Development
 Computer Science Honors Student @ University of South Florida
 
 📍 Tampa, FL  
-🔗 Portfolio: [https://tanzeelr.netlify.app](https://tanzeel-rahman.vercel.app/)
+🔗 Portfolio: https://tanzeel-rahman.vercel.app/
 
 
 ## 🚀 About Me
