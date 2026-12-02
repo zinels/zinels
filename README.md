@@ -2,6 +2,7 @@
 
 Software Engineer Intern | Backend & Application Development  
 Computer Science Honors Student @ University of South Florida
+AI for health, mobile and wearable sensing, health data pipelines | Seeking Fall 2027 PhD opportunities and research collaborations
 
 📍 Tampa, FL  
 🔗 Portfolio: https://tanzeel-rahman.vercel.app/
