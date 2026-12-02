@@ -11,7 +11,9 @@ Senior Computer Science student at the University of South Florida (Honors Colle
 - **[MUSER](https://github.com/zinels/muser-showcase)**: Android research platform for music-therapy sessions in dementia care.
 - **[Elderly passenger health monitoring](https://github.com/zinels/elderly-passenger-health-monitoring)**: led the ML pipeline for a multimodal health-alert prototype (TASH 2026).
 - **[Driving behavior study app](https://github.com/zinels/driving-behavior-app)**: Unity/Android instrumentation for a ~50-participant driving study.
-- **Moffitt Cancer Center**: Python pipelines standardizing genomic reports across 10,000+ patient records.
+- **AR interaction for children** (EnCoDe Lab, with a Ph.D. student): building Unity/C# task components for a study comparing gesture-based and controller-based AR interaction. In progress.
+- **AR accessibility for Parkinson's disease** (EnCoDe Lab, with a Ph.D. student): interviewing people with Parkinson's and clinicians to derive design requirements for AR support during freezing of gait. In progress.
+- **[Moffitt Cancer Center](https://github.com/zinels/health-data-pipelines-showcase)**: Python pipelines standardizing genomic reports across 10,000+ patient records.
 - **Biomechanics data fusion** (UR2PhD program): aligning EMG, joint-angle, and IMU recordings into synchronized datasets.
 - **Publication**: first author, ASEE 2026, on how generative AI shapes engineering students' learning. [Paper](https://doi.org/10.18260/1-2--59415)
 
